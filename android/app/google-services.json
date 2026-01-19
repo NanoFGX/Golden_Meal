@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "453618764230",
+    "project_id": "golden-meal-66568",
+    "storage_bucket": "golden-meal-66568.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453618764230:android:5dbb391949783bb7df8ac7",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg9PNKPP-GftfEW5tAuc5VdSg11S5wIX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

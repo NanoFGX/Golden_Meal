@@ -1,0 +1,1 @@
+const geminiApiKey ="AIzaSyBY3ImF6_-8tQ1uaX7Wvm8Ih86ta18jF-Q";
