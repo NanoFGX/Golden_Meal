@@ -88,13 +88,13 @@ All data communication is secured using **HTTPS with JSON**.
 
 ## 👥 Team Members (Group 5)
 
-| Name                                   | Matric No. | Role                          |
-|---------------------------------------|-----------:|-------------------------------|
-| Muhammad Danial Haikal bin Abdullah   | 223875     | Team Leader & Management      |
-| Muhammad Danial Haziq bin Ab Manah    | 225031     | Management & Organization     |
-| Zakaria bin Ali                       | 224259     | Documentation & Programming   |
-| Adib Zaquan Iskandar bin Norzilam     | 225300     | Programming & Presentation    |
-| Muhammad Nasrul Amin bin Mohd Napi    | 225651     | Design & Documentation        |
+| Name                                  | Role                          |
+|---------------------------------------|-------------------------------|
+| Muhammad Danial Haikal bin Abdullah   | Team Leader & Management      |
+| Muhammad Danial Haziq bin Ab Manah    | Management & Organization     |
+| Zakaria bin Ali                       | Documentation & Programming   |
+| Adib Zaquan Iskandar bin Norzilam     | Programming & Presentation    |
+| Muhammad Nasrul Amin bin Mohd Napi    | Design & Documentation        |
 
 ---
 
